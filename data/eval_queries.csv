@@ -1,0 +1,41 @@
+query,issue_type
+working from home and the vpn will not connect,vpn_connect
+remote access tunnel drops all the time,vpn_connect
+error 809 when I try to reach the company network,vpn_connect
+cannot reach internal sites from home,vpn_connect
+I am locked out of my computer,password_reset
+my login password stopped working,password_reset
+typed the wrong password too often and now blocked,password_reset
+how do I change my expired password,password_reset
+the printer only gives me empty sheets,printer
+documents I send to print never come out,printer
+how to set up the office printer on my notebook,printer
+printer says jam but nothing is stuck inside,printer
+I am not getting any new mail in outlook,email_sync
+my messages stay in the outbox,email_sync
+mail app on my mobile does not update,email_sync
+team mailbox is missing in outlook,email_sync
+no wireless network visible on my notebook,wifi
+connected to wlan but websites do not load,wifi
+internet is extremely slow in the meeting room,wifi
+my notebook keeps losing the wireless connection,wifi
+please install visual studio code for me,software_install
+I need pdf reader software,software_install
+installing an app fails with an error code,software_install
+need administrator rights to install a tool,software_install
+my notebook takes ages to boot,slow_laptop
+pc hangs when many applications are open,slow_laptop
+fan noise and the machine is sluggish,slow_laptop
+processor at 100 percent all the time,slow_laptop
+I need permission for the finance drive,access_request
+access denied on the hr sharepoint,access_request
+give me rights to the project folder,access_request
+how do I get access to the reporting database,access_request
+authenticator app codes invalid after getting a new phone,mfa
+no push notification for two factor sign in,mfa
+lost my mobile and cannot pass multi factor login,mfa
+sign in keeps looping after the second factor,mfa
+colleagues can not hear me during teams meetings,teams_audio
+my webcam is black in teams,teams_audio
+there is an echo in my video calls,teams_audio
+teams does not find my headset,teams_audio
