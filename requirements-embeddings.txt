@@ -1,0 +1,2 @@
+# Optional: adds the "embeddings" retriever to evaluate.py
+sentence-transformers>=2.7
