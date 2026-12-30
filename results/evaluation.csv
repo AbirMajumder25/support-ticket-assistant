@@ -1,0 +1,7 @@
+retriever,fields,P@1,P@3,P@5,MRR
+bm25,title+resolution,0.95,0.95,0.95,0.95
+tfidf-char,title+resolution,0.925,0.925,0.925,0.925
+tfidf-word,title+resolution,0.925,0.908,0.905,0.925
+bm25,title,0.8,0.808,0.8,0.808
+tfidf-char,title,0.8,0.8,0.8,0.8
+tfidf-word,title,0.8,0.8,0.79,0.8
