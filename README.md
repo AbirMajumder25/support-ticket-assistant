@@ -83,7 +83,7 @@ docker run -p 8000:8000 ticket-assistant
 ```
 app/        db.py (SQLite + SQL reports) · retriever.py · generator.py · service.py · main.py (FastAPI)
 data/       generate_tickets.py · tickets.csv · eval_queries.csv
-tests/      test_core.py · test_api.py
+tests/      test_db.py · test_retrieval.py · test_evaluation.py · test_generator.py · test_api.py (16 tests)
 evaluate.py · Dockerfile · requirements.txt
 ```
 
